@@ -1,8 +1,5 @@
 # Chatbot System (Python)
 
-Project ini berisi aplikasi Python bernama `sys_chatbot.py` yang
-berfungsi sebagai sistem chatbot.
-
 ## Cara Menjalankan
 
 ### 1. Clone Repository
